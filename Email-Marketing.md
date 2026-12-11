@@ -118,5 +118,3 @@ Email marketing continues to be a useful digital marketing strategy for business
 However, success does not depend on sending a large number of emails. Businesses need to understand their audience, create valuable content and measure campaign performance regularly.
 
 For businesses looking to explore digital marketing strategies, learning about email marketing is a good starting point.
-
-Learn More: Explore this [[complete guide to email marketing](https://primedigitalcore.com/)](https://primedigitalcore.com/) to understand its strategies, benefits, tools and practical applications.Welcome to the Email-Marketing wiki!
